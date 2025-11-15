@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2020,
+    "available": true,
+    "pricePerDay": 25000
+  },
+  {
+    "id": 2,
+    "brand": "Toyota",
+    "model": "X5",
+    "year": 2022,
+    "available": true,
+    "pricePerDay": 35000
+  },
+  {
+    "id": 3,
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2022,
+    "available": true,
+    "pricePerDay": 35000
+  },
+  {
+    "id": 4,
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2022,
+    "available": true,
+    "pricePerDay": 35000
+  },
+  {
+    "id": 5,
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2022,
+    "available": true,
+    "pricePerDay": 35000
+  },
+  {
+    "id": 6,
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2022,
+    "available": true,
+    "pricePerDay": 35000
+  }
+]
